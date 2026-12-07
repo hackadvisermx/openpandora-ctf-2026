@@ -36,6 +36,12 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 32 | ctfd-plus | rev | 100 | Resuelto |
 | 34 | switcheroo | rev | 100 | Resuelto |
 | 35 | universal | rev | 100 | Resuelto |
+| 36 | glottem | rev | 100 | Resuelto |
+| 37 | meow meow | rev | 100 | Resuelto |
+| 38 | puzzlepalooza | rev | 100 | Resuelto |
+| 39 | rbp | rev | 100 | Resuelto |
+| 40 | shattered-memories | rev | 100 | Resuelto |
+| 41 | technically-correct | rev | 100 | Resuelto |
 
 ## Registro de trabajo
 
@@ -76,3 +82,9 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **32 — ctfd-plus (rev, 100 pts)**: inversión de función hash de 32 rondas en `ctfd_plus` -> `lactf{m4yb3_th3r3_1s_s0m3_m3r1t_t0_us1ng_4_db}`.
 - **34 — switcheroo (rev, 100 pts)**: tabla de posiciones válidas en `.data` de `switcheroo` -> `HVM{sw1tch3d_4t_th3_l4st_s3c0nd_butn0b0dyw4s3v3rl00k1ngqu13tly}`.
 - **35 — universal (rev, 100 pts)**: sistema lineal bit a bit sobre $\mathbb{F}_2$ en `FlagChecker.class` -> `lactf{1_d0nt_see_3_b1ll10n_s0lv3s_y3t}`.
+- **36 — glottem (rev, 100 pts)**: políglota `sh`/`node`/`python3` resuelto por DP sobre matriz de pesos mínimos + rolling hash -> `lactf{solve_one_get_two_free_deal}`.
+- **37 — meow meow (rev, 100 pts)**: búsqueda inversa de 5 pasos en los 7 autómatas de `data.zip` -> `lactf{meow_you_found_me_epcsihnxos}`.
+- **38 — puzzlepalooza (rev, 100 pts)**: Sudoku 9×9 empaquetado en nibbles con máscara XOR de 6 bits -> `HVM{solving_all_these_puzzles_without_looking_at_them}`.
+- **39 — rbp (rev, 100 pts)**: máquina de estados con `mprotect` + `SIGSEGV` y desplazamiento César -> `HVM{plant4suns1_h7t0wd_and_rs3nt0w}`.
+- **40 — shattered-memories (rev, 100 pts)**: reconstrucción de 5 bloques `strncmp` en `shattered-memories` -> `HVM{glu3d_th3_m3m0r13s_b4ck_up_t0g3th3r}`.
+- **41 — technically-correct (rev, 100 pts)**: ELF64 con `e_ident` alterado y autómata sobre 61 páginas `PT_LOAD` -> `lactf{i_l0v3_l1nux_elf_p4rs1ng}`.
