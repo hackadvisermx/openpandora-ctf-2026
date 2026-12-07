@@ -74,6 +74,16 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 71 | Golem VM | rev | 200 | Resuelto |
 | 72 | 24-static-gates | crypto | 200 | Resuelto |
 | 73 | breakroom-posters | forensics | 200 | Resuelto |
+| 74 | helm hell | rev | 200 | Resuelto |
+| 75 | lactf-1986 | rev | 200 | Resuelto |
+| 76 | String Cheese | rev | 200 | Resuelto |
+| 77 | lantern-clockwork | crypto | 250 | Resuelto |
+| 78 | door-jamb | rev | 250 | Resuelto |
+| 79 | ghostlog | forensics | 250 | Resuelto |
+| 80 | the-three-sat-problem | rev | 250 | Resuelto |
+| 81 | spoiled-run | forensics | 300 | Resuelto |
+| 82 | the-ceremony-audit | crypto | 300 | Resuelto |
+| 83 | the-night-desk | misc | 300 | Resuelto |
 
 ## Registro de trabajo
 
@@ -151,3 +161,13 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **71 — Golem VM (rev, 200 pts)**: inversión de VM de pila en `golem.py` -> `HVM{g0l3m_runs_wh4t_y0u_f33d_1t}`.
 - **72 — 24-static-gates (crypto, 200 pts)**: camino mínimo `PASS_VERIFIED` con Dijkstra + SHA-256 + XOR -> `HVM{50eb3866047d1e0c444aa6a7}`.
 - **73 — breakroom-posters (forensics, 200 pts)**: LSB canal azul en `c06_breakroom_posters_event_open_01.png` -> `HVM{f225643ec46c48da036d1174}`.
+- **74 — helm hell (rev, 200 pts)**: descompilación de VM Brainfuck en plantillas Go/Helm (`_helpers.tpl`) -> `lactf{t4k1ng_7h3_h3lm_0f_h31m_73mp14t3s}`.
+- **75 — lactf-1986 (rev, 200 pts)**: extracción de `CHALL.EXE` desde imagen FAT12 y fuerza bruta sobre LFSR de 20 bits -> `lactf{3asy_3nough_7o_8rute_f0rce_bu7_n0t_ea5y_en0ugh_jus7_t0_brut3_forc3}`.
+- **76 — String Cheese (rev, 200 pts)**: comparación directa `strcmp` con `"blueberry"` en `string-cheese_chal` -> `HVM{w5_string_cheese_a2dfcf782a42}`.
+- **77 — lantern-clockwork (crypto, 250 pts)**: recuperación de estado inicial de LFSR de 16 bits por texto plano conocido -> `HVM{c70edaeafcf917e428f609c1}`.
+- **78 — door-jamb (rev, 250 pts)**: coordenada abierta única por capa de colisionadores + `SHA-256` + XOR -> `HVM{f1ce48a67a60c417538f7132}`.
+- **79 — ghostlog (forensics, 250 pts)**: validación CRC32 de tramas `GHOSTLOG` y descifrado `SHA-256` de trama `0xDE` -> `HVM{18b1f6977e1da5acbbc05632}`.
+- **80 — the-three-sat-problem (rev, 250 pts)**: extracción simbólica de circuito booleano con `capstone` y resolución DPLL -> `lactf{is_the_three_body_problem_np_hard}`.
+- **81 — spoiled-run (forensics, 300 pts)**: correlación de `maintenance_record.txt`, `sensor_reel_b.txt` y `telematics.txt` -> `HVM{cold_snap_1253_D-15}`.
+- **82 — the-ceremony-audit (crypto, 300 pts)**: conciliación de `ISSUANCE.json`, `TRANSCRIPT.json`, `REGISTRY.json` y `HSM.json` -> `HVM{audit_30_K-6892_late_entry}`.
+- **83 — the-night-desk (misc, 300 pts)**: reconstrucción de credencial `ND-411048-6-7859`, desbloqueo en `/desk` y hallazgo de auditoría -> `HVM{desk_SEAL_DUPLICATE_18-24-25}`.
