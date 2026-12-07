@@ -94,6 +94,13 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 91 | Chinese Lazy Theorem 2 | crypto | 500 | Resuelto |
 | 92 | Hill Hard | crypto | 500 | Resuelto |
 | 93 | FishMaze | misc | 300 | Resuelto |
+| 94 | Vector's Machine | misc | 500 | Resuelto |
+| 95 | jason-fan-club | web | 200 | Resuelto |
+| 96 | Blinders | crypto | 500 | Resuelto |
+| 97 | McEliece | crypto | 500 | Resuelto |
+| 98 | spreading-secrets | crypto | 100 | Resuelto |
+| 99 | mikumikubeam | misc | 150 | Resuelto |
+| 100 | Py Storage | misc | 300 | Resuelto |
 
 ## Registro de trabajo
 
@@ -191,3 +198,10 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **91 — Chinese Lazy Theorem 2 (crypto, 500 pts)**: consultas mod `p` y mod `q` + CRT + barrido de 30 múltiplos de `p*q` -> `HVM{w5_chinese_lazy_theorem_2_ffd9b026}`.
 - **92 — Hill Hard (crypto, 500 pts)**: recuperación de columnas del subespacio `6..18` mod `95` mediante 14 consultas XOR + CRT sobre $\mathbb{F}_5$ y $\mathbb{F}_{19}$ -> `HVM{w5_hill_hard_72d76d2e978a}`.
 - **93 — FishMaze (misc, 300 pts)**: cálculo de ruta mínima BFS en `map1.json` codificada en `player_kernel` -> `HVM{w5_fishmaze_bbb46adec527}`.
+- **94 — Vector's Machine (misc, 500 pts)**: recuperación de pesos y sesgo del semiespacio lineal mediante búsqueda binaria sobre $b$ y vectores canónicos $e_i$ -> `HVM{81a0bedc265dace326ee16ee}`.
+- **95 — jason-fan-club (web, 200 pts)**: autenticación como administrador usando las credenciales por defecto expuestas en `auth.py` (`admin-owo` / `30`) -> `HVM{j4s0ns_t0k3n_n0t_s0_s3cr3t}`.
+- **96 — Blinders (crypto, 500 pts)**: identificación del elemento faltante en `NIST256p` explotando linealidad de suma de puntos sobre pares/impares en 16 rondas -> `HVM{w5_blinders_fcd8a438}`.
+- **97 — McEliece (crypto, 500 pts)**: ataque a McEliece-GRS con columnas aleatorias mediante cuadrado de Schur acortado, Sidelnikov–Shestakov y Berlekamp–Welch -> `HVM{ebba5e5ac53cf2b2649c83bd}`.
+- **98 — spreading-secrets (crypto, 100 pts)**: reducción a ecuación univariada de grado $3^9$ en $\mathbb{F}_p$ y búsqueda de raíces con PARI/GP `polrootsmod` -> `lactf{d0nt_d3r1v3_th3_wh0l3_p0lyn0m14l_fr0m_th3_s3cr3t_t00!!!}`.
+- **99 — mikumikubeam (misc, 150 pts)**: extracción LSB de planos de bits `-stegano` de ImageMagick detectando $N=22080$ y `192x115+243` -> `lactf{m1ku_m1ku_n1_s7eguwu}`.
+- **100 — Py Storage (misc, 300 pts)**: inyección de registro `secret_password` aprovechando *universal newlines* (`\r`) en `TextDatabase.get()` -> `HVM{w5_py_storage_8b7c04269693}`.
