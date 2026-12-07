@@ -84,6 +84,16 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 81 | spoiled-run | forensics | 300 | Resuelto |
 | 82 | the-ceremony-audit | crypto | 300 | Resuelto |
 | 83 | the-night-desk | misc | 300 | Resuelto |
+| 84 | mint-ledger | crypto | 300 | Resuelto |
+| 85 | Circo | rev | 300 | Resuelto |
+| 86 | LCG | crypto | 300 | Resuelto |
+| 87 | Guess The Bit | crypto | 300 | Resuelto |
+| 88 | Finals Simulator | rev | 300 | Resuelto |
+| 89 | Symatrix | misc | 300 | Resuelto |
+| 90 | tape-vm | rev | 350 | Resuelto |
+| 91 | Chinese Lazy Theorem 2 | crypto | 500 | Resuelto |
+| 92 | Hill Hard | crypto | 500 | Resuelto |
+| 93 | FishMaze | misc | 300 | Resuelto |
 
 ## Registro de trabajo
 
@@ -171,3 +181,13 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **81 — spoiled-run (forensics, 300 pts)**: correlación de `maintenance_record.txt`, `sensor_reel_b.txt` y `telematics.txt` -> `HVM{cold_snap_1253_D-15}`.
 - **82 — the-ceremony-audit (crypto, 300 pts)**: conciliación de `ISSUANCE.json`, `TRANSCRIPT.json`, `REGISTRY.json` y `HSM.json` -> `HVM{audit_30_K-6892_late_entry}`.
 - **83 — the-night-desk (misc, 300 pts)**: reconstrucción de credencial `ND-411048-6-7859`, desbloqueo en `/desk` y hallazgo de auditoría -> `HVM{desk_SEAL_DUPLICATE_18-24-25}`.
+- **84 — mint-ledger (crypto, 300 pts)**: reconstrucción del número de serie maestro mediante Teorema Chino del Resto (CRT) en `c08_mint_ledger_event_open_01.json` -> `HVM{752c36d41c2bffc9729b0cdf}`.
+- **85 — Circo (rev, 300 pts)**: consulta a `/circo.circo` con cabecera HTTP `Range: bytes=0-100` -> `HVM{w5_circo_5f8e392b}`.
+- **86 — LCG (crypto, 300 pts)**: recuperación de parámetros `(m, c, lcg_n)` de un LCG y reconstrucción de los 8 primos RSA -> `HVM{w5_lcg_2d9e1546dc01}`.
+- **87 — Guess The Bit (crypto, 300 pts)**: distinción de cuadrados perfectos en $\mathbb{Z}$ por ausencia de reducción `% n` -> `HVM{w5_guess_the_bit_9823cac0f703}`.
+- **88 — Finals Simulator (rev, 300 pts)**: inversión aritmética de `(c * 17) % 253` y constantes de `main` -> `HVM{w5_finals_simulator_aedea19b6f43}`.
+- **89 — Symatrix (misc, 300 pts)**: comparación diferencial entre mitad izquierda y reflejo derecho en `symatrix.png` -> `HVM{w5_symatrix_777c54667735}`.
+- **90 — tape-vm (rev, 350 pts)**: ejecución inversa de 120 instrucciones biyectivas en formato `PCUTVM01` -> `HVM{872e8e634afb74b7a7f2eb11}`.
+- **91 — Chinese Lazy Theorem 2 (crypto, 500 pts)**: consultas mod `p` y mod `q` + CRT + barrido de 30 múltiplos de `p*q` -> `HVM{w5_chinese_lazy_theorem_2_ffd9b026}`.
+- **92 — Hill Hard (crypto, 500 pts)**: recuperación de columnas del subespacio `6..18` mod `95` mediante 14 consultas XOR + CRT sobre $\mathbb{F}_5$ y $\mathbb{F}_{19}$ -> `HVM{w5_hill_hard_72d76d2e978a}`.
+- **93 — FishMaze (misc, 300 pts)**: cálculo de ruta mínima BFS en `map1.json` codificada en `player_kernel` -> `HVM{w5_fishmaze_bbb46adec527}`.
