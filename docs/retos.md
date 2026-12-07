@@ -20,6 +20,15 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 14 | not-so-lazy-trigrams | crypto | 100 | Resuelto |
 | 15 | spreading-secrets | crypto | 100 | Pendiente |
 | 16 | the-clock | crypto | 100 | Resuelto |
+| 17 | CATS! | misc | 100 | Resuelto |
+| 18 | purged-messages | misc | 100 | Resuelto |
+| 19 | EBE | misc | 100 | Resuelto |
+| 20 | a hacker's notes | misc | 100 | En progreso |
+| 21 | crypt-of-the-necropuzzler | rev | 100 | Resuelto |
+| 22 | hike to where? | misc | 100 | Resuelto |
+| 23 | closed | misc | 100 | Resuelto |
+| 24 | patricks-paraflag | rev | 100 | Resuelto |
+| 25 | gacha | misc | 100 | Resuelto |
 
 ## Registro de trabajo
 
@@ -43,3 +52,12 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **13 — lazy-bigrams (crypto, 100 pts)**: doble mapeo fonético OTAN + sustitución por bigramas resuelto con DFS -> `lactf{n0t_r34lly_4_b1gr4m_su8st1tu7ion_bu7_1_w1ll_tak3_1t_f0r_n0w}`.
 - **14 — not-so-lazy-trigrams (crypto, 100 pts)**: 3 sustituciones independientes (`i % 3`) resueltas con hill-climbing -> `lactf{still_too_lazy_to_write_a_plaintext_so_heres_a_random_wikipedia_article}`.
 - **16 — the-clock (crypto, 100 pts)**: grupo $x^2 + y^2 \equiv 1 \pmod p$ de orden $p+1$ suave resuelto con Pohlig-Hellman + BSGS -> `lactf{t1m3_c0m3s_f4r_u_4all}`.
+- **17 — CATS! (misc, 100 pts)**: comentario EXIF en Base64 en `CATS.jpeg` -> `HVM{n1n3_l1v3s_n0_s3cr3ts}`.
+- **18 — purged-messages (misc, 100 pts)**: concatenación de los 6 fragmentos de `#general` en Base64 -> `HVM{wh4t_th3_m0ds_t00k_4w4y}`.
+- **19 — EBE (misc, 100 pts)**: filtrado de paquetes UDP sin Evil Bit (RFC 3514) en `EBE.pcap` -> `lactf{3V1L_817_3xf1l7R4710N_4_7H3_W1N_51D43c8000034d0c}`.
+- **21 — crypt-of-the-necropuzzler (rev, 100 pts)**: resolución del puzzle 7×7 por backtracking -> `lactf{i_may_or_may_not_have_blatantly_stolen_a_taiji_puzzle_lol}`.
+- **22 — hike to where? (misc, 100 pts)**: identificación OSINT de la excursión de Carey Nachenberg (UCLA) en Skull Rock -> `lactf{skull_rock}`.
+- **23 — closed (misc, 100 pts)**: chunk `tEXt` (`Description`) en el PNG -> `HVM{d00r_w4s_n3v3r_l0ck3d}`.
+- **24 — patricks-paraflag (rev, 100 pts)**: desintercalado de mitades en `patricks-paraflag` -> `lactf{the_flag_got_lost_in_infinity}`.
+- **25 — gacha (misc, 100 pts)**: XOR entre `owo.png` y `uwu.png` cifrados con la misma clave -> `lactf{zh0ng_l7_x_ch7ld3_b4t_w7th_x0r}`.
+- Se documentó el protocolo anti-baneo en `docs/anti-baneo.md` siguiendo `../GUIA_ANTI_BANEO_CTF.md`.
