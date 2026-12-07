@@ -54,6 +54,15 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 50 | hold-the-onions | misc | 100 | Resuelto |
 | 51 | not-just-a-hobby | misc | 100 | Resuelto |
 | 52 | The Night Log | misc | 100 | Resuelto |
+| 53 | invented-word | forensics | 150 | Resuelto |
+| 54 | Resurrection Bug | forensics | 150 | Resuelto |
+| 55 | north-gallery-door | rev | 150 | Resuelto |
+| 56 | ravin-cryptosystem | crypto | 150 | Resuelto |
+| 57 | valentines-day | crypto | 150 | Resuelto |
+| 58 | very-hot | crypto | 150 | Resuelto |
+| 59 | big e | crypto | 150 | Resuelto |
+| 60 | misdirection | crypto | 150 | Resuelto |
+| 62 | endians | misc | 150 | Resuelto |
 
 ## Registro de trabajo
 
@@ -111,3 +120,12 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **50 — hold-the-onions (misc, 100 pts)**: filtrado de tickets VIP con CRC-16-HQX y decodificación SHA-256 -> `HVM{daff6951da278e89415085f9}`.
 - **51 — not-just-a-hobby (misc, 100 pts)**: renderizado de coordenadas válidas de 7 bits en el módulo Verilog `v.v` -> `HVM{n0t_just4_h0bby}`.
 - **52 — The Night Log (misc, 100 pts)**: iniciales de las 26 líneas `night-audit WARN` en `night_log.txt` -> `HVM{n1ght_sh1ft_t3lls_4ll}`.
+- **53 — invented-word (forensics, 150 pts)**: LSB de muestras PCM de 16 bits en `clip_032.wav` -> `HVM{52a615c4fec2550807ef1033}`.
+- **54 — Resurrection Bug (forensics, 150 pts)**: recuperación de rama borrada `event-night` en `git reflog --all` -> `HVM{1b9b45f31e9dc6599843128d}`.
+- **55 — north-gallery-door (rev, 150 pts)**: inversión de XOR lineal en `door` -> `HVM{97c9f87d15affa749713a8fe}`.
+- **56 — ravin-cryptosystem (crypto, 150 pts)**: factorización de módulo de 200 bits y raíces $2^{16}$-ésimas por `fastpow` erróneo -> `lactf{g@rbl3d_r6v1ng5}`.
+- **57 — valentines-day (crypto, 150 pts)**: recuperación de clave Vigenère de 161 caracteres con crib `intro.txt` -> `HVM{r0s3s_4r3_r3d_c1ph3rs_4r3_t00}`.
+- **58 — very-hot (crypto, 150 pts)**: factorización de $n = p(p+6)(p+12)$ vía raíz cúbica -> `HVM{t00_h0t_t0_h4ndl3_tw1c3}`.
+- **59 — big e (crypto, 150 pts)**: ataque de módulo común RSA con `egcd(e_1, e_2)` -> `HVM{b1g_3_sm4ll_d_s3nd_h3lp}`.
+- **60 — misdirection (crypto, 150 pts)**: obtención de flag vía `/flag` cuando `current_count >= 14` -> `lactf{d0nt_b3_n0nc00p3r4t1v3_w1th_my_s3rv3r}`.
+- **62 — endians (misc, 150 pts)**: inversión de UTF-16BE/UTF-16LE en `chall.txt` -> `lactf{1_sur3_h0pe_th1s_d0es_n0t_g3t_l0st_1n_translati0n!}`.
