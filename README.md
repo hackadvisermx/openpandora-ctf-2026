@@ -1,35 +1,53 @@
-# OpenPandora CTF 2026 — write-ups
+# OpenPandora CTF 2026 — Write-ups (`Human vs Machine 01`)
 
-Resolución y documentación de los retos de [OpenPandora CTF 2026](https://ctf.openpandora.tech/challenges).
+Repositorio de soluciones didácticas y reproducibles de [OpenPandora CTF 2026 — Human vs Machine 01](https://ctf.openpandora.tech/challenges), elaborado por el equipo **hackuaz** (`hackadvisermx`).
 
-## Estado
+## Resumen del evento
 
-- Repositorio local independiente, creado dentro de `ctf-writeups/`.
-- Fecha de inicio: 2026-12-06.
-- El acceso a los retos y el envío de flags requieren sesión en `ctf.openpandora.tech`.
+- **Evento:** OpenPandora CTF 2026 (`Human vs Machine 01`)
+- **Equipo:** `hackuaz` (`hackadvisermx`)
+- **Marcador final en CTFd:** **48th place** — **18,300 puntos**
+- **Write-ups documentados:** **95 directorios** en `retos/` (numerados hasta `100`, con **97 retos** registrados en [docs/retos.md](docs/retos.md) sumando **16,400 puntos** documentados)
 
-## Estructura
+| Categoría | Retos en índice | Enfoque principal |
+| :--- | :---: | :--- |
+| `crypto` | 29 | RSA, curvas elípticas, códigos GRS/McEliece, PRNG, CRT, álgebra sobre $\mathbb{F}_p$ |
+| `rev` | 29 | Binarios x86-64/ARM/WASM/Java, máquinas virtuales, Z3/SMT, análisis estático |
+| `misc` | 27 | Esteganografía, autómatas, protocolos de red, programación dinámica y optimización |
+| `forensics` | 9 | Bitácoras, capturas, registro de sistema, artefactos en disco y audio |
+| `web` | 3 | Lógica de aplicación, autenticación y configuración |
+
+## Estructura del repositorio
 
 ```text
-retos/NN-slug/
-  README.md       # análisis, solución y flag (sin publicar secretos por accidente)
-docs/
-  retos.md        # inventario y seguimiento
+openpandora-ctf-2026/
+├── README.md          # Presentación y guía de uso para estudiantes
+├── docs/
+│   ├── retos.md       # Inventario completo y bitácora de resolución
+│   └── ...
+└── retos/
+    └── NN-slug/
+        ├── README.md  # Write-up paso a paso + script reproducible
+        └── ...        # Scripts auxiliares cuando el solver es extenso
 ```
 
-## Criterios de documentación
+## Estándar didáctico de cada write-up
 
-Cada write-up en `retos/NN-slug/README.md` debe seguir un formato **didáctico, paso a paso y 100 % reproducible** pensado para estudiantes:
+Todos los write-ups en `retos/NN-slug/README.md` están redactados en español pensando en estudiantes que quieran aprender y reproducir cada solución desde cero:
 
-1. **Metadatos**: Categoría, Puntos, ID CTFd.
-2. **Objetivo**: qué archivo o servicio se entrega y qué se busca recuperar.
-3. **Análisis paso a paso**: explicación clara de los conceptos técnicos, pistas o propiedades matemáticas/de ingeniería inversa utilizadas.
-4. **Procedimiento reproducible**: comandos exactos de terminal y script completo (Python / Node / Bash) listo para copiar y ejecutar sobre los archivos del reto.
-5. **Resultado**: la flag verificada.
-6. **Lecciones aprendidas**: aprendizajes clave para estudiantes.
+1. **Metadatos:** categoría, puntaje e ID en CTFd.
+2. **Objetivo:** qué artefacto o servicio se analiza y qué se busca obtener.
+3. **Análisis paso a paso:** explicación clara del fundamento técnico, criptográfico o de ingeniería inversa.
+4. **Procedimiento reproducible:** comandos exactos y *script* completo (`Python`, `Node`, `PARI/GP` o `Bash`).
+5. **Resultado:** la bandera verificada.
+6. **Lecciones aprendidas:** síntesis de la vulnerabilidad o técnica y cómo prevenirla o aplicarla.
 
-Las credenciales, cookies y tokens se mantienen fuera del repositorio.
+## Cómo reproducir las soluciones
 
-## Referencias
+La mayoría de los *scripts* requieren únicamente Python 3 estándar. Para los retos con dependencias específicas se indica el comando exacto en cada write-up (por ejemplo, `uv run --with pycryptodome,z3-solver,ecdsa python3 solve.py` o `gp` de PARI/GP).
 
-- [OpenPandora CTF — Retos](https://ctf.openpandora.tech/challenges)
+## Índice de retos
+
+Consulta el listado completo con categorías, puntajes y enlaces en [docs/retos.md](docs/retos.md).
+
+> Las credenciales, *cookies*, *tokens* y archivos temporales locales se mantienen fuera del repositorio mediante `.gitignore`.
