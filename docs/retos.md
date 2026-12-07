@@ -51,6 +51,7 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 48 | small-pieces | forensics | 100 | Resuelto |
 | 49 | owl-in-the-room-tone | forensics | 100 | Resuelto |
 | 50 | hold-the-onions | misc | 100 | Resuelto |
+| 51 | not-just-a-hobby | misc | 100 | Resuelto |
 | 52 | The Night Log | misc | 100 | Resuelto |
 
 ## Registro de trabajo
@@ -106,4 +107,5 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **48 — small-pieces (forensics, 100 pts)**: 6 peticiones `curl` en `access.log` ordenadas por `part` y decodificadas en Base64 -> `HVM{th3_w4tch_c4ught_1t_4t_9_02}`.
 - **49 — owl-in-the-room-tone (forensics, 100 pts)**: demodulación FSK (780/1170 Hz, 20 ms/bit) en `c01_roomtone_event_open_01.wav` -> `HVM{ac1de29b54ecc76f743b8233}`.
 - **50 — hold-the-onions (misc, 100 pts)**: filtrado de tickets VIP con CRC-16-HQX y decodificación SHA-256 -> `HVM{daff6951da278e89415085f9}`.
+- **51 — not-just-a-hobby (misc, 100 pts)**: renderizado de coordenadas válidas de 7 bits en el módulo Verilog `v.v` -> `HVM{n0t_just4_h0bby}`.
 - **52 — The Night Log (misc, 100 pts)**: iniciales de las 26 líneas `night-audit WARN` en `night_log.txt` -> `HVM{n1ght_sh1ft_t3lls_4ll}`.
