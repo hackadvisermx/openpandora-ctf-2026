@@ -23,12 +23,19 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 17 | CATS! | misc | 100 | Resuelto |
 | 18 | purged-messages | misc | 100 | Resuelto |
 | 19 | EBE | misc | 100 | Resuelto |
-| 20 | a hacker's notes | misc | 100 | En progreso |
+| 20 | a hacker's notes | misc | 100 | Resuelto |
 | 21 | crypt-of-the-necropuzzler | rev | 100 | Resuelto |
 | 22 | hike to where? | misc | 100 | Resuelto |
 | 23 | closed | misc | 100 | Resuelto |
 | 24 | patricks-paraflag | rev | 100 | Resuelto |
 | 25 | gacha | misc | 100 | Resuelto |
+| 27 | mixed signals | misc | 100 | Resuelto |
+| 28 | cat bomb! | misc | 100 | Resuelto |
+| 30 | extended | misc | 100 | Resuelto |
+| 31 | caterpillar | rev | 100 | Resuelto |
+| 32 | ctfd-plus | rev | 100 | Resuelto |
+| 34 | switcheroo | rev | 100 | Resuelto |
+| 35 | universal | rev | 100 | Resuelto |
 
 ## Registro de trabajo
 
@@ -61,3 +68,11 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **24 — patricks-paraflag (rev, 100 pts)**: desintercalado de mitades en `patricks-paraflag` -> `lactf{the_flag_got_lost_in_infinity}`.
 - **25 — gacha (misc, 100 pts)**: XOR entre `owo.png` y `uwu.png` cifrados con la misma clave -> `lactf{zh0ng_l7_x_ch7ld3_b4t_w7th_x0r}`.
 - Se documentó el protocolo anti-baneo en `docs/anti-baneo.md` siguiendo `../GUIA_ANTI_BANEO_CTF.md`.
+- **20 — a hacker's notes (misc, 100 pts)**: LUKS v1 Twofish abierto con `hacker765`, `encryption.masterPassword` recuperado de `database.sqlite` y nota Joplin descifrada (SJCL CCM) -> `lactf{S3cUr3_yOUR_C4cH3D_3nCRYP71On_P422woRD2}`.
+- **27 — mixed signals (misc, 100 pts)**: alfabeto fonético OTAN audible en `message.wav` -> `lactf{c4n_y0u_plz_unm1x_my_s1gn4lz}`.
+- **28 — cat bomb! (misc, 100 pts)**: `User Comment` EXIF en Base64 -> `HVM{b00m_g03s_th3_k1tty}`.
+- **30 — extended (misc, 100 pts)**: inversión de bit MSB (`b & 0x7f`) en `chall.txt` -> `lactf{Funnily_Enough_This_Looks_Different_On_Mac_And_Windows}`.
+- **31 — caterpillar (rev, 100 pts)**: conteo unario `-~` sobre `[]` en `caterpillar.js` -> `HVM{v3ry_hungry_st1ll_hungry}`.
+- **32 — ctfd-plus (rev, 100 pts)**: inversión de función hash de 32 rondas en `ctfd_plus` -> `lactf{m4yb3_th3r3_1s_s0m3_m3r1t_t0_us1ng_4_db}`.
+- **34 — switcheroo (rev, 100 pts)**: tabla de posiciones válidas en `.data` de `switcheroo` -> `HVM{sw1tch3d_4t_th3_l4st_s3c0nd_butn0b0dyw4s3v3rl00k1ngqu13tly}`.
+- **35 — universal (rev, 100 pts)**: sistema lineal bit a bit sobre $\mathbb{F}_2$ en `FlagChecker.class` -> `lactf{1_d0nt_see_3_b1ll10n_s0lv3s_y3t}`.
