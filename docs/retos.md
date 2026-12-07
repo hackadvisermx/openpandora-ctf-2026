@@ -42,6 +42,10 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 39 | rbp | rev | 100 | Resuelto |
 | 40 | shattered-memories | rev | 100 | Resuelto |
 | 41 | technically-correct | rev | 100 | Resuelto |
+| 43 | grammar | misc | 100 | Resuelto |
+| 44 | turnstile | web | 100 | Pendiente |
+| 45 | lucky-flag | web | 100 | Resuelto |
+| 46 | Handset Murmur | misc | 100 | Resuelto |
 
 ## Registro de trabajo
 
@@ -88,3 +92,6 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **39 — rbp (rev, 100 pts)**: máquina de estados con `mprotect` + `SIGSEGV` y desplazamiento César -> `HVM{plant4suns1_h7t0wd_and_rs3nt0w}`.
 - **40 — shattered-memories (rev, 100 pts)**: reconstrucción de 5 bloques `strncmp` en `shattered-memories` -> `HVM{glu3d_th3_m3m0r13s_b4ck_up_t0g3th3r}`.
 - **41 — technically-correct (rev, 100 pts)**: ELF64 con `e_ident` alterado y autómata sobre 61 páginas `PT_LOAD` -> `lactf{i_l0v3_l1nux_elf_p4rs1ng}`.
+- **43 — grammar (misc, 100 pts)**: derivación del árbol coloreado `tree.png` según `grammar-notes.txt` -> `HVM{g0t_pr00f}`.
+- **45 — lucky-flag (web, 100 pts)**: decodificación XOR `0x62` de la cadena en `main.js` -> `HVM{lucky_sl0ts_p4y_0ut}`.
+- **46 — Handset Murmur (misc, 100 pts)**: decodificación Morse por envolvente RMS de `handset_loop_142.wav` -> `HVM{reversed_bandpass_murmur}`.
