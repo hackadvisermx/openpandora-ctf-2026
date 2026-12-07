@@ -63,6 +63,11 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 59 | big e | crypto | 150 | Resuelto |
 | 60 | misdirection | crypto | 150 | Resuelto |
 | 62 | endians | misc | 150 | Resuelto |
+| 63 | McFlagChecker | rev | 150 | Resuelto |
+| 64 | ooo | rev | 150 | Resuelto |
+| 65 | the-fish | rev | 150 | Resuelto |
+| 66 | Kling Insert | crypto | 150 | Resuelto |
+| 67 | pepper-sudoku | misc | 150 | Resuelto |
 
 ## Registro de trabajo
 
@@ -129,3 +134,8 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **59 — big e (crypto, 150 pts)**: ataque de módulo común RSA con `egcd(e_1, e_2)` -> `HVM{b1g_3_sm4ll_d_s3nd_h3lp}`.
 - **60 — misdirection (crypto, 150 pts)**: obtención de flag vía `/flag` cuando `current_count >= 14` -> `lactf{d0nt_b3_n0nc00p3r4t1v3_w1th_my_s3rv3r}`.
 - **62 — endians (misc, 150 pts)**: inversión de UTF-16BE/UTF-16LE en `chall.txt` -> `lactf{1_sur3_h0pe_th1s_d0es_n0t_g3t_l0st_1n_translati0n!}`.
+- **63 — McFlagChecker (rev, 150 pts)**: inversión de LCG + $6^x \bmod 251$ + matriz $40\times 40 \bmod 251$ en datapack de Minecraft -> `lactf{y4Y_th1s_fl4g_g1v3s_y0u_4_d14m0nd}`.
+- **64 — ooo (rev, 150 pts)**: mapeo de homoglifos Unicode `o` y suma adyacente en `ooo.py` -> `HVM{4ll_th3_0s_4r3_d1ff3r3nt}`.
+- **65 — the-fish (rev, 150 pts)**: inversión de trayectoria de Collatz en programa `><>` -> `lactf{7h3r3_m4y_83_50m3_155u35_w17h_7h15_1f_7h3_c011472_c0nj3c7ur3_15_d15pr0v3n}`.
+- **66 — Kling Insert (crypto, 150 pts)**: recuperación de LCG mod $2^{31}-1$ en `insert_log.txt` -> `HVM{n3xt_fr4m3_1s_pr3d1ct4bl3}`.
+- **67 — pepper-sudoku (misc, 150 pts)**: Sudoku 9×9 + clave SHA-256 + XOR -> `HVM{70a84400e98df55067751d74}`.
