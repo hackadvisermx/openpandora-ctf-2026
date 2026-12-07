@@ -68,6 +68,7 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 65 | the-fish | rev | 150 | Resuelto |
 | 66 | Kling Insert | crypto | 150 | Resuelto |
 | 67 | pepper-sudoku | misc | 150 | Resuelto |
+| 68 | reflection | rev | 150 | Resuelto |
 | 69 | Five Brothers | crypto | 200 | Resuelto |
 | 70 | Receipt Checker | rev | 200 | Resuelto |
 | 71 | Golem VM | rev | 200 | Resuelto |
@@ -144,6 +145,7 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **65 — the-fish (rev, 150 pts)**: inversión de trayectoria de Collatz en programa `><>` -> `lactf{7h3r3_m4y_83_50m3_155u35_w17h_7h15_1f_7h3_c011472_c0nj3c7ur3_15_d15pr0v3n}`.
 - **66 — Kling Insert (crypto, 150 pts)**: recuperación de LCG mod $2^{31}-1$ en `insert_log.txt` -> `HVM{n3xt_fr4m3_1s_pr3d1ct4bl3}`.
 - **67 — pepper-sudoku (misc, 150 pts)**: Sudoku 9×9 + clave SHA-256 + XOR -> `HVM{70a84400e98df55067751d74}`.
+- **68 — reflection (rev, 150 pts)**: Nonograma `40x8` en bytecode DWARF (`DW_CFA_val_expression` en `.eh_frame`) -> `lactf{sike_this_is_actually_a_pumber_reference}`.
 - **69 — Five Brothers (crypto, 200 pts)**: factor primo compartido entre `brother_2` y `brother_4` (`gcd`) -> `HVM{b0050dfcce8db36d73e52c08}`.
 - **70 — Receipt Checker (rev, 200 pts)**: búsqueda sobre 6 bloques de 4 caracteres SHA-256 en `checker.py` -> `HVM{2c84cf3c9ae78f0afec0103e}`.
 - **71 — Golem VM (rev, 200 pts)**: inversión de VM de pila en `golem.py` -> `HVM{g0l3m_runs_wh4t_y0u_f33d_1t}`.
