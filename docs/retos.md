@@ -42,10 +42,16 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 39 | rbp | rev | 100 | Resuelto |
 | 40 | shattered-memories | rev | 100 | Resuelto |
 | 41 | technically-correct | rev | 100 | Resuelto |
+| 42 | 1000xREV | rev | 100 | Resuelto |
 | 43 | grammar | misc | 100 | Resuelto |
 | 44 | turnstile | web | 100 | Pendiente |
 | 45 | lucky-flag | web | 100 | Resuelto |
 | 46 | Handset Murmur | misc | 100 | Resuelto |
+| 47 | Registry Sheet | forensics | 100 | Resuelto |
+| 48 | small-pieces | forensics | 100 | Resuelto |
+| 49 | owl-in-the-room-tone | forensics | 100 | Resuelto |
+| 50 | hold-the-onions | misc | 100 | Resuelto |
+| 52 | The Night Log | misc | 100 | Resuelto |
 
 ## Registro de trabajo
 
@@ -95,3 +101,9 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **43 — grammar (misc, 100 pts)**: derivación del árbol coloreado `tree.png` según `grammar-notes.txt` -> `HVM{g0t_pr00f}`.
 - **45 — lucky-flag (web, 100 pts)**: decodificación XOR `0x62` de la cadena en `main.js` -> `HVM{lucky_sl0ts_p4y_0ut}`.
 - **46 — Handset Murmur (misc, 100 pts)**: decodificación Morse por envolvente RMS de `handset_loop_142.wav` -> `HVM{reversed_bandpass_murmur}`.
+- **42 — 1000xREV (rev, 100 pts)**: consultas TXT directas a `15.235.50.63:53` para los 272 bits -> `HVM{0n3_byt3_4t_4_t1m3_1000_t1m3s}`.
+- **47 — Registry Sheet (forensics, 100 pts)**: hoja `vale_basement` (`veryHidden`) en `court_service_registry.xlsx` -> `HVM{v4l3s_r3g1stry_h4s_4_b4s3m3nt}`.
+- **48 — small-pieces (forensics, 100 pts)**: 6 peticiones `curl` en `access.log` ordenadas por `part` y decodificadas en Base64 -> `HVM{th3_w4tch_c4ught_1t_4t_9_02}`.
+- **49 — owl-in-the-room-tone (forensics, 100 pts)**: demodulación FSK (780/1170 Hz, 20 ms/bit) en `c01_roomtone_event_open_01.wav` -> `HVM{ac1de29b54ecc76f743b8233}`.
+- **50 — hold-the-onions (misc, 100 pts)**: filtrado de tickets VIP con CRC-16-HQX y decodificación SHA-256 -> `HVM{daff6951da278e89415085f9}`.
+- **52 — The Night Log (misc, 100 pts)**: iniciales de las 26 líneas `night-audit WARN` en `night_log.txt` -> `HVM{n1ght_sh1ft_t3lls_4ll}`.
