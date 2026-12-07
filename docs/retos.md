@@ -34,6 +34,7 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 | 30 | extended | misc | 100 | Resuelto |
 | 31 | caterpillar | rev | 100 | Resuelto |
 | 32 | ctfd-plus | rev | 100 | Resuelto |
+| 33 | pbr | rev | 100 | Resuelto |
 | 34 | switcheroo | rev | 100 | Resuelto |
 | 35 | universal | rev | 100 | Resuelto |
 | 36 | glottem | rev | 100 | Resuelto |
@@ -91,6 +92,7 @@ Este inventario se actualizará conforme se inspeccionen y resuelvan los retos e
 - **30 — extended (misc, 100 pts)**: inversión de bit MSB (`b & 0x7f`) en `chall.txt` -> `lactf{Funnily_Enough_This_Looks_Different_On_Mac_And_Windows}`.
 - **31 — caterpillar (rev, 100 pts)**: conteo unario `-~` sobre `[]` en `caterpillar.js` -> `HVM{v3ry_hungry_st1ll_hungry}`.
 - **32 — ctfd-plus (rev, 100 pts)**: inversión de función hash de 32 rondas en `ctfd_plus` -> `lactf{m4yb3_th3r3_1s_s0m3_m3r1t_t0_us1ng_4_db}`.
+- **33 — pbr (rev, 100 pts)**: inversión de shader SPIR-V (`sea_frag`) en binario Rust/Vulkano -> `lactf{ru5t_vu1k4n_n_sp1rv_mak3_pr3tty_ba53d_r3v}`.
 - **34 — switcheroo (rev, 100 pts)**: tabla de posiciones válidas en `.data` de `switcheroo` -> `HVM{sw1tch3d_4t_th3_l4st_s3c0nd_butn0b0dyw4s3v3rl00k1ngqu13tly}`.
 - **35 — universal (rev, 100 pts)**: sistema lineal bit a bit sobre $\mathbb{F}_2$ en `FlagChecker.class` -> `lactf{1_d0nt_see_3_b1ll10n_s0lv3s_y3t}`.
 - **36 — glottem (rev, 100 pts)**: políglota `sh`/`node`/`python3` resuelto por DP sobre matriz de pesos mínimos + rolling hash -> `lactf{solve_one_get_two_free_deal}`.
