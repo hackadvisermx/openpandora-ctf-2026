@@ -1,0 +1,11 @@
+# Evidencia local, sesiones y secretos
+.env
+.env.*
+cookies*.txt
+session*.json
+evidencia-local/
+.playwright-mcp/
+
+# Temporales
+tmp/
+.DS_Store
